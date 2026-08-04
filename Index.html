@@ -1,85 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
+
+<head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Page Title -->
     <title>Welcome To TechQuill</title>
-    </head>
+</head>
 <!-- Body Of the Page-->
-    <body>
-        <!-- Header-->
+
+<body>
+    <!-- Header-->
     <header>
         <div>
-      <h1>TechQuill</h1>
+            <h1>TechQuill</h1>
             <!-- logo Image -->
             <img src="techquill_logo.jpg" alt="TechQuill Logo" width="512" height="512">
             <p>Your Go to Place for Tech Products</p>
-    </div>
-    </header>
-        <main>
-            <!-- Main Section -->
-            <section>
-            <div>
-            <h2>Top Selling Products</h2>
-            <p>All the Tech You Need. Right Here.</p>
-            </div>
-            <div>
+        </div>
+        <!-- Navigate To Products Page -->
+        <nav>
             <ul>
-                <li>Gaming PCs</li>
-                <li>Gaming Chairs</li>
-                <li>Frameless Gaming Monitors</li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about_us.html">About us</a></li>
             </ul>
-            <p>Explore our New Products</p>
+        </nav>
+    </header>
+    <main>
+        <!-- Main Section -->
+        <section>
+            <div>
+                <h2>Top Selling Products</h2>
+                <p>All the Tech You Need. Right Here.</p>
             </div>
-            <!-- Navigate To Products Page -->
-             <div>
-             <nav>
-            <a href="products.html" target="_blank">Products</a>
-             </nav>
-             </div>
-            </section>
-            <!-- Search Function -->
-            <section>
-                <div>
-            <form>
-                <label for="search">Search</label>
-                <input id="search" type="text" placeholder="Search Product" required>
-                <button type="submit">Search</button>
-            </form>
+            <div>
+                <ul>
+                    <li>Gaming PCs</li>
+                    <li>Gaming Chairs</li>
+                    <li>Frameless Gaming Monitors</li>
+                </ul>
+                <p>Explore our New Products</p>
             </div>
-            </section>
-             <!-- Product Price Table -->
-            <section>
-               <div>
-            <table border="2">
-                <caption>Hot selling Products</caption>
-                <tr>
-                    <th>Product</th>
-                    <th>Category</th>
-                    <th>Price</th>
-                </tr>
-                <tr>
-                    <td>Gaming PCs</td>
-                    <td>PC</td>
-                    <td>Rs. 180,000</td>
-                </tr>
-                <tr>
-                    <td>Gaming Chairs</td>
-                    <td>Chairs</td>
-                    <td>Rs. 45,999</td>
-                </tr>
-                <tr>
-                    <td>Frameless Gaming Monitors</td>
-                    <td>Monitors</td>
-                    <td>Rs. 79,999</td>
-                </tr>
-            </table>
+        </section>
+        <!-- Search Function -->
+        <section>
+            <div>
+                <form action="products.html" method="get">
+                    <label for="search">Search</label>
+                    <input id="search" name="search" type="text" placeholder="Search Product" required>
+                    <button type="submit">Search</button>
+                </form>
             </div>
-            </section>
-        </main>
-        <footer>
-            <p>© 2026 TechQuill</p>
-            <p>All Rights Reserved By TechQuill</p>
-        </footer>
-    </body>
-    </html>
+        </section>
+        <!-- Product Price Table -->
+        <section>
+            <div>
+                <table border="2">
+                    <caption>Hot selling Products</caption>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gaming PCs</td>
+                            <td>PC</td>
+                            <td>Rs. 180,000</td>
+                        </tr>
+                        <tr>
+                            <td>Gaming Chairs</td>
+                            <td>Chairs</td>
+                            <td>Rs. 45,999</td>
+                        </tr>
+                        <tr>
+                            <td>Frameless Gaming Monitors</td>
+                            <td>Monitors</td>
+                            <td>Rs. 79,999</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <!-- Email register section D-->
+        <section>
+            <div>
+                <form action="register.html" method="post">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="Email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 TechQuill.<br>All Rights Reserved By TechQuill</p>
+    </footer>
+</body>
+</html>
